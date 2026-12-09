@@ -1,8 +1,10 @@
 ﻿using lab;
 
+string filePath = args.Length > 0 ? args[0] : "temperatures.txt";
+
 TemperatureStorage temperatureStorage = new TemperatureStorage();
 
-temperatureStorage.LoadListFromFile("C:\\all not basic\\Для учебы\\Проектирование информационных систем\\test.txt");
+temperatureStorage.LoadListFromFile(filePath);
 
 while (true)
 {
@@ -21,7 +23,7 @@ while (true)
             Console.ReadKey();
             break;
         case "3":
-            temperatureStorage.SaveListToFile("C:\\all not basic\\Для учебы\\Проектирование информационных систем\\test.txt");
+            temperatureStorage.SaveListToFile(filePath);
             return;
     }
 }
