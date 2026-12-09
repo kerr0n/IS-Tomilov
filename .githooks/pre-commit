@@ -1,0 +1,11 @@
+#!/bin/sh
+
+set -e
+
+echo "Checking changes..."
+git diff --cached --check
+
+echo "Running tests..."
+dotnet test lab/TemperatureTests/TemperatureTests.csproj --verbosity minimal
+
+echo "All checks passed!"
