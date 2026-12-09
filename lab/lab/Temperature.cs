@@ -12,7 +12,7 @@
         private int _x;
         private int _y;
 
-        public Temperature(DateOnly date, string place, double value, int x, int y) 
+        public Temperature(DateOnly date, string place, double value, int x, int y)
             : this("temperature", date, place, value, x, y)
         {
         }

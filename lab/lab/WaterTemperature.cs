@@ -6,7 +6,7 @@ namespace lab
     {
         private double _depth;
 
-        public WaterTemperature(DateOnly date, string place, double value, int x, int y, double depth) 
+        public WaterTemperature(DateOnly date, string place, double value, int x, int y, double depth)
             : base("water", date, place, value, x, y)
         {
             _depth = depth;
