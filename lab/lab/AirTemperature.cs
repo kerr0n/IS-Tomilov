@@ -6,7 +6,7 @@ namespace lab
     {
         private double _height;
 
-        public AirTemperature(DateOnly date, string place, double value, int x, int y, double height) 
+        public AirTemperature(DateOnly date, string place, double value, int x, int y, double height)
             : base("air", date, place, value, x, y)
         {
             _height = height;

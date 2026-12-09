@@ -11,7 +11,7 @@ while (true)
     Console.Clear();
     Menu();
     string? input = Console.ReadLine();
-    switch(input)
+    switch (input)
     {
         case "1":
             UserInput();
