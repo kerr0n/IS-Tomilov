@@ -12,3 +12,10 @@ CoverageReport/
 *.diagsession
 *.nettrace
 temperatures.txt
+
+publish/
+artifacts/
+
+*.exe
+*.dll
+*.pdb
