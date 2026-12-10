@@ -8,24 +8,21 @@
 
 Все команды выполняются из корневой папки репозитория.
 
+## Запуск готового релиза
+
+1. Перейдите в раздел Releases на GitHub.
+2. Скачайте файл lab.exe из раздела Assets.
+3. Запустите скачанный файл.
+
+Приложение предназначено для Windows x64.
+Установка .NET не требуется.
+
 ## Развёртывание проекта
 
 ```powershell
 git clone https://github.com/kerr0n/IS-Tomilov.git
 cd IS-Tomilov
 dotnet restore lab/lab.slnx
-```
-
-## Компиляция приложения
-
-```powershell
-dotnet build lab/lab/lab.csproj -c Release
-```
-
-## Запуск приложения
-
-```powershell
-dotnet run --project lab/lab/lab.csproj -c Release
 ```
 
 ## Запуск модульных тестов
@@ -39,16 +36,3 @@ dotnet test lab/TemperatureTests/TemperatureTests.csproj
 ```powershell
 git config core.hooksPath .githooks
 ```
-
-## Создание автономного приложения
-
-Для запуска программы без установленного .NET необходимо
-скомпилировать приложение с помощью Native AOT.
-
-```powershell
-dotnet publish lab/lab/lab.csproj -c Release -r win-x64 -p:PublishAot=true -p:OptimizationPreference=Size -o publish/win-x64
-```
-
-Готовое приложение находится в папке `publish/win-x64/`.
-
-Для запуска необходимо открыть файл `lab.exe`.
